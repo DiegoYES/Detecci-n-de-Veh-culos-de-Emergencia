@@ -1,0 +1,39 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# --- Entornos Virtuales ---
+env/
+venv/
+.env
+
+# --- Archivos Pesados y Datasets ---
+# No subimos las 48,000 imágenes, solo el código para generarlas o una muestra
+dataset/
+datasets/
+*.zip
+*.tar.gz
+
+# --- Videos de Prueba ---
+# Los videos pesan mucho para GitHub
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# --- Logs y Resultados Temporales de YOLO ---
+runs/
+wandb/
+
+# --- IDEs y Sistemas Operativos ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Nota sobre el Modelo ---
+# Como best.pt pesa 6MB, SÍ lo dejamos subir.
+# Si pesara más de 100MB, tendríamos que ignorarlo aquí.
+# !modelo/best.pt
